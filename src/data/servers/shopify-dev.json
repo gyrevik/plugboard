@@ -2,7 +2,7 @@
   "addedAt": "2026-10-15",
   "auth": "none",
   "category": "commerce",
-  "checkedAt": "2026-11-11",
+  "checkedAt": "2026-12-01",
   "lang": "TypeScript",
   "maintainer": "Shopify",
   "name": "Shopify Dev",
@@ -16,5 +16,5 @@
   "transport": [
     "stdio"
   ],
-  "url": "https://shopify.dev/docs/apps/build/ai-toolkit"
+  "url": "https://shopify.dev/docs/api/ai-toolkit"
 }

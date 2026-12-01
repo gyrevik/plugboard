@@ -2,7 +2,7 @@
   "addedAt": "2026-10-15",
   "auth": "oauth",
   "category": "work",
-  "checkedAt": "2026-11-10",
+  "checkedAt": "2026-12-01",
   "endpoint": "https://mcp.atlassian.com/v2/mcp",
   "maintainer": "Atlassian",
   "name": "Atlassian (Jira & Confluence)",
@@ -17,5 +17,5 @@
   "transport": [
     "http"
   ],
-  "url": "https://www.atlassian.com/platform/rovo-mcp"
+  "url": "https://www.atlassian.com/platform/mcp"
 }
