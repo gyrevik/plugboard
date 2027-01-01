@@ -2,7 +2,7 @@
   "addedAt": "2026-10-15",
   "auth": "oauth",
   "category": "automation",
-  "checkedAt": "2026-11-10",
+  "checkedAt": "2027-01-01",
   "endpoint": "https://mcp.zapier.com/api/v1/connect",
   "maintainer": "Zapier",
   "name": "Zapier",
